@@ -1,29 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="375" viewBox="0 0 500 375" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="419" viewBox="0 0 540 419" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
 <style>
   .t { font-size: 14px; }
   .b { font-weight: 700; }
   .blink { animation: blink 1.1s step-end infinite; }
   @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
 </style>
-<rect x="0.5" y="0.5" width="499" height="374" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-<path d="M0.5 10.5a10 10 0 0 1 10-10h479a10 10 0 0 1 10 10V34H0.5z" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="539" height="418" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 10.5a10 10 0 0 1 10-10h519a10 10 0 0 1 10 10V34H0.5z" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="22" cy="18" r="5.5" fill="#c1c9d0"/>
 <circle cx="41" cy="18" r="5.5" fill="#c1c9d0"/>
 <circle cx="60" cy="18" r="5.5" fill="#c1c9d0"/>
-<text x="250.0" y="23" text-anchor="middle" font-size="12.5" fill="#57606a">borjan@github: ~</text>
+<text x="270.0" y="23" text-anchor="middle" font-size="12.5" fill="#57606a">borjan@github: ~</text>
 
 <text x="34" y="60" class="t" xml:space="preserve"><tspan fill="#57606a">~$</tspan><tspan fill="#1f2328">&#160;neofetch</tspan></text>
 
 <text x="34" y="92.0" class="t b" fill="#000000" xml:space="preserve">borjan@github</text>
-<text x="34" y="114.0" class="t" fill="#d8dee4" xml:space="preserve">----------------------------------------------</text>
+<text x="34" y="114.0" class="t" fill="#d8dee4" xml:space="preserve">--------------------------------------------------</text>
 <text x="34" y="136.0" class="t" xml:space="preserve"><tspan fill="#57606a">Work</tspan><tspan fill="#c8d1d9">&#160;.......&#160;</tspan><tspan fill="#1f2328">Software&#160;Engineering,&#160;AI&#160;/&#160;ML</tspan></text>
-<text x="34" y="158.0" class="t" xml:space="preserve"><tspan fill="#57606a">Languages</tspan><tspan fill="#c8d1d9">&#160;..&#160;</tspan><tspan fill="#1f2328">Java,&#160;Python,&#160;JavaScript,&#160;HTML,&#160;CSS</tspan></text>
+<text x="34" y="158.0" class="t" xml:space="preserve"><tspan fill="#57606a">Languages</tspan><tspan fill="#c8d1d9">&#160;..&#160;</tspan><tspan fill="#1f2328">Java,&#160;Python,&#160;JavaScript,&#160;SQL,&#160;HTML,&#160;CSS</tspan></text>
 <text x="34" y="180.0" class="t" xml:space="preserve"><tspan fill="#57606a">Frameworks</tspan><tspan fill="#c8d1d9">&#160;.&#160;</tspan><tspan fill="#1f2328">Spring&#160;Boot,&#160;React</tspan></text>
-<text x="34" y="219.6" class="t b" fill="#000000" xml:space="preserve">Contact</text>
-<text x="34" y="241.6" class="t" fill="#d8dee4" xml:space="preserve">----------------------------------------------</text>
-<text x="34" y="263.6" class="t" xml:space="preserve"><tspan fill="#57606a">Email</tspan><tspan fill="#c8d1d9">&#160;......&#160;</tspan><tspan fill="#1f2328">borjangjorgjievski1@gmail.com</tspan></text>
-<text x="34" y="285.6" class="t" xml:space="preserve"><tspan fill="#57606a">LinkedIn</tspan><tspan fill="#c8d1d9">&#160;...&#160;</tspan><tspan fill="#1f2328">linkedin.com/in/borjan-gjorgjievski</tspan></text>
-<text x="34" y="307.6" class="t" xml:space="preserve"><tspan fill="#57606a">Location</tspan><tspan fill="#c8d1d9">&#160;...&#160;</tspan><tspan fill="#1f2328">Skopje,&#160;North&#160;Macedonia</tspan></text>
+<text x="34" y="202.0" class="t" xml:space="preserve"><tspan fill="#57606a">Database</tspan><tspan fill="#c8d1d9">&#160;...&#160;</tspan><tspan fill="#1f2328">PostgreSQL</tspan></text>
+<text x="34" y="224.0" class="t" xml:space="preserve"><tspan fill="#57606a">Containers</tspan><tspan fill="#c8d1d9">&#160;.&#160;</tspan><tspan fill="#1f2328">Docker,&#160;Docker&#160;Compose</tspan></text>
+<text x="34" y="263.6" class="t b" fill="#000000" xml:space="preserve">Contact</text>
+<text x="34" y="285.6" class="t" fill="#d8dee4" xml:space="preserve">--------------------------------------------------</text>
+<text x="34" y="307.6" class="t" xml:space="preserve"><tspan fill="#57606a">Email</tspan><tspan fill="#c8d1d9">&#160;......&#160;</tspan><tspan fill="#1f2328">borjangjorgjievski1@gmail.com</tspan></text>
+<text x="34" y="329.6" class="t" xml:space="preserve"><tspan fill="#57606a">LinkedIn</tspan><tspan fill="#c8d1d9">&#160;...&#160;</tspan><tspan fill="#1f2328">linkedin.com/in/borjan-gjorgjievski</tspan></text>
+<text x="34" y="351.6" class="t" xml:space="preserve"><tspan fill="#57606a">Location</tspan><tspan fill="#c8d1d9">&#160;...&#160;</tspan><tspan fill="#1f2328">Skopje,&#160;North&#160;Macedonia</tspan></text>
 
-<text x="34" y="349.4" class="t" xml:space="preserve"><tspan fill="#57606a">~$</tspan><tspan fill="#1f2328" class="blink">&#160;&#9608;</tspan></text>
+<text x="34" y="393.4" class="t" xml:space="preserve"><tspan fill="#57606a">~$</tspan><tspan fill="#1f2328" class="blink">&#160;&#9608;</tspan></text>
 </svg>
